@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wordcraft": {"command": "${HOME}/.cargo/bin/wordcraft-cli", "args": ["mcp", "--author", "AI Agent"]},
+    "gridcraft": {"command": "${HOME}/.cargo/bin/gridcraft-cli", "args": ["mcp"]},
+    "wordcraft-app": {"command": "${HOME}/.cargo/bin/wordcraft-cli", "args": ["mcp", "--connect", "127.0.0.1:7981"], "enabled": false},
+    "gridcraft-app": {"command": "${HOME}/.cargo/bin/gridcraft-cli", "args": ["mcp", "--connect", "7979"], "enabled": false}
+  }
+}

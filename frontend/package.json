@@ -1,0 +1,31 @@
+{
+  "name": "claim-harness-ui",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "prebuild": "node scripts/copy-dcv.mjs",
+    "predev": "node scripts/copy-dcv.mjs",
+    "test": "node scripts/check-markdown.mjs",
+    "test:live-view": "node scripts/check-live-view.mjs"
+  },
+  "dependencies": {
+    "bedrock-agentcore": "^0.4.5",
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-markdown": "^10.1.0",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.0.4",
+    "tailwindcss": "^4.2.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}

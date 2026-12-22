@@ -1,0 +1,24 @@
+[project]
+name = "harness-poc"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "boto3>=1.43.114",
+    "fastapi>=0.143.1",
+    "httpx>=0.28.1",
+    "mcp<2",
+    "pyobjc-framework-quartz>=12.2.2; sys_platform == 'darwin'",
+    "pypdf[crypto]>=6.21.1",
+    "strands-agents>=1.50.0",
+    "strands-agents-tools[local-chromium-browser,use-computer]>=0.8.10",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[tool.uv]
+managed = true
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pytest>=9.1.1",
+]

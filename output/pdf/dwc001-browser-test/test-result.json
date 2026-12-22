@@ -1,0 +1,15 @@
+{
+  "status": "not_completed",
+  "conversation_id": "2c9f2df6-2935-4d5f-a905-1b9d0e874cbb",
+  "tools_tested": [
+    "managed browser",
+    "temporary screenshot-grounded computer_use adapter using InvokeBrowser"
+  ],
+  "finding": "Name field rendered typed letters as unreadable square glyphs in the native cloud Chrome PDF viewer; reproduced via independent Live View keyboard input. Exact font/encoding cause has not been isolated.",
+  "sensitive_fields": "SSN and DOB never entered",
+  "submitted": false,
+  "diagnostic_entry_cleared": true,
+  "cloud_session_status": "ended",
+  "screenshot": "pdf-test-blocked.png",
+  "production_configuration_changed": false
+}
